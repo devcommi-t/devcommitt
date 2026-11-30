@@ -27,41 +27,76 @@
 // =========================================================================
 [
   {
-    "slug": "demo-storefront-one",
-    "demo": true,
+    "slug": "lamsa",
     "featured": true,
-    "title": "Demo Storefront One",
+    "title": "Lamsa Fashion",
     "client": "",
-    "category": "Shopify Store Design",
-    "summary": "Demo entry. Replace with a real project: a short description of the storefront and what you delivered.",
+    "category": "Fashion Storefront",
+    "summary": "Arabic (RTL) women's fashion store with a plum-and-pink look, a floating-flower hero and a scrolling category ticker.",
     "services": [
-      "Store design",
-      "Theme development"
+      "Store design"
     ],
-    "url": "",
+    "url": "https://ao4973475-sys.github.io/lamsa/",
     "image": "",
     "mobileImage": "",
-    "overview": "Demo content. Describe the brand, the brief and the result.",
+    "overview": "",
     "goals": [],
     "challenges": [],
     "approach": "",
-    "tech": [
-      "Shopify Online Store 2.0"
-    ],
+    "tech": [],
     "outcomes": []
   },
   {
-    "slug": "demo-storefront-two",
-    "demo": true,
-    "featured": false,
-    "title": "Demo Storefront Two",
+    "slug": "vyrks",
+    "featured": true,
+    "title": "VYRKS",
     "client": "",
-    "category": "Theme Customization",
-    "summary": "Demo entry. Add screenshots to assets/img/projects/ and point image and mobileImage at them.",
+    "category": "Streetwear Store",
+    "summary": "Bold black-and-white performance streetwear store with a full-bleed hero, marquee strips and a drop-focused catalog.",
     "services": [
-      "Theme customization"
+      "Store design"
     ],
-    "url": "",
+    "url": "https://vyrks.store/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "orbit",
+    "featured": true,
+    "title": "orbit.",
+    "client": "",
+    "category": "Electronics Store",
+    "summary": "Clean Apple-devices storefront for Cairo with same-day delivery, cash on delivery and 0% installments.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://jessex1.github.io/demo-stotres/electronics/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "beit-living",
+    "featured": false,
+    "title": "Beit Living",
+    "client": "",
+    "category": "Furniture Store",
+    "summary": "Warm, editorial storefront for handmade Damietta furniture, with free delivery, assembly and fabric swatches.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://jessex1.github.io/demo-stotres/furniture/",
     "image": "",
     "mobileImage": "",
     "overview": "",

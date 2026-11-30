@@ -372,8 +372,8 @@ if (waNum.startsWith('00')) waNum = waNum.slice(2); else if (waNum.startsWith('0
 
   // ---- HERO ----
   HOME.hero = () => {
-    const heroDesktopImage = H.image || (feat && feat.image) || '';
-    const heroMobileImage = H.mobileImage || (feat && feat.mobileImage) || heroDesktopImage;
+    const heroDesktopImage = H.image || ''; // الهيرو مش بياخد صورة من المشاريع تاني / hero no longer borrows a project image (set hero.image in site.json to use one)
+    const heroMobileImage = H.mobileImage || heroDesktopImage;
     const chips = (Array.isArray(H.chips) ? H.chips : []).filter(x => typeof x === 'string' && x.trim()).slice(0, 3);
     const CHIP_ICONS = [ICON.layout, ICON.phone, ICON.sparkle];
     const tw = (H.typed && Array.isArray(H.typed.words) ? H.typed.words : []).filter(w => typeof w === 'string' && w.trim());
