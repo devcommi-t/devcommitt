@@ -27,6 +27,106 @@
 // =========================================================================
 [
   {
+    "slug": "nevermore",
+    "featured": true,
+    "title": "NEVERMORE",
+    "client": "",
+    "category": "Streetwear Store",
+    "summary": "Dark, high-contrast streetwear store with a neon-lime accent, a full-bleed hero, a scrolling slogan ticker and a drop-focused catalog.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://ao4973475-sys.github.io/nevermore/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "raze",
+    "featured": true,
+    "title": "RAZE",
+    "client": "",
+    "category": "Streetwear Store",
+    "summary": "Bold streetwear storefront with an outlined neon headline, floating particles, dark mode, wishlist and a lookbook.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://ao4973475-sys.github.io/raze/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "lunara",
+    "featured": true,
+    "title": "LUNARA",
+    "client": "",
+    "category": "Fashion Storefront",
+    "summary": "Soft, editorial womenswear store in dusty rose, with a full-bleed story-driven hero, serif italics and a scrolling brand ticker.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://ao4973475-sys.github.io/luna/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "maison",
+    "featured": false,
+    "title": "MAISON ÉLLE",
+    "client": "",
+    "category": "Fashion Storefront",
+    "summary": "Refined luxury fashion boutique in cream and burgundy, with an elegant serif headline, a framed editorial hero and a minimal, airy layout.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://ao4973475-sys.github.io/maison/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
+    "slug": "urban",
+    "featured": false,
+    "title": "URBAN",
+    "client": "",
+    "category": "Streetwear Store",
+    "summary": "Bold everyday-essentials store with a big sans-and-italic headline, a full-bleed colour hero, lime accents and an Arabic/English switch.",
+    "services": [
+      "Store design"
+    ],
+    "url": "https://ao4973475-sys.github.io/urban/",
+    "image": "",
+    "mobileImage": "",
+    "overview": "",
+    "goals": [],
+    "challenges": [],
+    "approach": "",
+    "tech": [],
+    "outcomes": []
+  },
+  {
     "slug": "lamsa",
     "featured": true,
     "title": "Lamsa Fashion",
